@@ -3,23 +3,23 @@ import type { Testimonial } from '@/types';
 export const testimonials: Testimonial[] = [
   {
     id: '1',
-    name: 'Sankeerth ms',
+    name: 'Sidharth A R',
     location: 'Bengaluru, Karnataka',
     rating: 5,
     review:
       'Our Munnar trip was beautifully organized. Every detail was taken care of, from the hotel to the sightseeing. The driver was knowledgeable and friendly. Highly recommended!',
     trip: 'Munnar Hills Retreat',
-    avatar: 'https://images.pexels.com/photos/590472/pexels-photo-590472.jpeg?auto=compress&cs=tinysrgb&h=200&w=200',
+    avatar: 'images/p reviewers/review-6.jpeg',
   },
   {
     id: '2',
-    name: 'Parthipan k',
+    name: 'Gautham Krishna',
     location: 'Kollam, Kerala',
     rating: 5,
     review:
       'The Kashmir package exceeded all expectations. The houseboat stay on Dal Lake was magical, and the Gulmarg gondola ride was unforgettable. Thank you for a wonderful experience!',
     trip: 'Kashmir Paradise on Earth',
-    avatar: 'https://images.pexels.com/photos/5308640/pexels-photo-5308640.jpeg?auto=compress&cs=tinysrgb&h=200&w=200',
+    avatar: 'images/p reviewers/review-4.jpeg',
   },
   {
     id: '3',
@@ -29,36 +29,36 @@ export const testimonials: Testimonial[] = [
     review:
       'Great value for the Goa package. The beach resort was excellent and the itinerary covered all the important spots. Would have liked more time at Palolem Beach though.',
     trip: 'Goa Beach Bliss',
-    avatar: 'https://images.pexels.com/photos/33680700/pexels-photo-33680700.jpeg?auto=compress&cs=tinysrgb&h=200&w=200',
+    avatar: 'images/p reviewers/review-5.jpeg',
   },
   {
     id: '4',
-    name: 'no name',
-    location: 'Chennai, Tamil Nadu',
+    name: 'Jagan M R',
+    location: 'Kollam, Kerala',
     rating: 5,
     review:
       'The Rajasthan heritage trail was a journey through history. The desert camp at Jaisalmer was the highlight. Our guide was excellent and made every fort come alive with stories.',
     trip: 'Rajasthan Heritage Trail',
-    avatar: 'https://images.pexels.com/photos/7717254/pexels-photo-7717254.jpeg?auto=compress&cs=tinysrgb&h=200&w=200',
+    avatar: 'images/p reviewers/review-3.jpeg',
   },
   {
     id: '5',
-    name: '[Customer Name 5]',
+    name: 'Nihila P',
     location: 'Delhi',
-    rating: 5,
+    rating: 4,
     review:
-      'The Kerala backwaters houseboat experience was pure bliss. The food was incredible and the crew made us feel like royalty. This is how travel should be.',
-    trip: 'Kerala Backwaters Cruise',
-    avatar: 'https://images.pexels.com/photos/5197205/pexels-photo-5197205.jpeg?auto=compress&cs=tinysrgb&h=200&w=200',
+      'Had such a wonderful experience with WAYON! Our Goa and Chikmagalur trip was filled with beautiful moments and memories we’ll cherish for a long time. Really appreciate the effort the whole team put into making our journey this special. Thank you for making the trip more than just a trip. ❤️.',
+    trip: 'Goa and Chikmagalur',
+    avatar: 'images/p reviewers/reviw-1.jpeg',
   },
   {
     id: '6',
-    name: '[Customer Name 6]',
-    location: 'Pune, Maharashtra',
+    name: 'Adish A',
+    location: 'Trivandrum, Kerala',
     rating: 5,
     review:
       'Booked the Himalayan adventure for our college group. The trekking and river rafting were thrilling. Everything was well-organized and safety was clearly a priority.',
-    trip: 'Himalayan Adventure Expedition',
-    avatar: 'https://images.pexels.com/photos/37273005/pexels-photo-37273005.png?auto=compress&cs=tinysrgb&h=200&w=200',
+    trip: 'Goa',
+    avatar: 'images/p reviewers/review-2.jpeg',
   },
 ];

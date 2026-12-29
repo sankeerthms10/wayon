@@ -13,7 +13,7 @@ export const teamMembers: TeamMember[] = [
     name: 'Midhun Mahesh',
     role: '(General Manager)',
     bio: 'Oversees the team and daily operations, making sure every trip is well planned and every customer is taken care of.Midhun Mahesh helps turn our travel plans into smooth and memorable experiences.',
-    image: 'images/p owners/owners-4.jpeg.webp',
+    image: 'images/p owners/owner-6.jpeg',
   },
   {
     id: '3',
@@ -28,5 +28,19 @@ export const teamMembers: TeamMember[] = [
     role: '(Customer Relations Manager)',
     bio: 'Takes care of our customers from their first enquiry to the end of their journey. Aromal S M makes sure every traveler feels heard, supported, and well taken care of throughout their experience with WAYON.',
     image: '/images/p owners/owners-3.jpeg',
+  },
+  {
+    id: '5',
+    name: 'Adithyan B H',
+    role: '(Trip Manager)',
+    bio: 'The person behind the smooth and memorable journeys at WAYON Destinations. Friendly, approachable and always ready to help, he makes sure everyone feels comfortable, enjoys the trip and returns home with amazing memories.',
+    image: 'images/p owners/owner-5.jpeg',
+  },
+  {
+    id: '6',
+    name: 'Akshay Karun',
+    role: '(Trip Coordinator)',
+    bio: 'Responsible for coordinating trips and ensuring everything runs smoothly. Always ready to assist travellers, manage arrangements and provide support throughout the journey, making every trip comfortable, organised and enjoyable.',
+    image: 'images/p reviewers/review 7.jpeg',
   },
 ];
