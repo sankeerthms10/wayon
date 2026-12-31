@@ -207,7 +207,7 @@ export const packages: Package[] = [
     durationDays: 1,
     price: 1400,
     category: 'Weekend',
-    image: 'https://images.pexels.com/photos/18758350/pexels-photo-18758350.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    image: '/images/p tvm/tvm main.jpeg',
     description: 'Explore the best of Trivandrum in a fun-filled one-day getaway!',
     longDescription:
       'One-Day Trivandrum Package covering Neyyar Dam, Trivandrum Zoo or Priyadarshini Planetarium, Napier Museum, and Kovalam or Lulu Mall.',
@@ -258,7 +258,7 @@ export const packages: Package[] = [
     durationDays: 1,
     price: 1900,
     category: 'Students',
-    image: 'https://images.pexels.com/photos/31836726/pexels-photo-31836726.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    image: '/images/p wagamon/vagamon main.jpeg',
     description: 'Peaceful hill destination filled with misty mountains, green meadows, and beautiful views.',
     longDescription:
       'Take a refreshing break from the routine and enjoy a day surrounded by the beauty of Vagamon. Explore the peaceful meadows, walk through the pine forest, enjoy the scenic views at Kolahalamed and Parunthumpara, and make memories along the way.',
@@ -383,16 +383,16 @@ export const packages: Package[] = [
     id: '7',
     slug: 'Kodaikanal-4-days',
     title: 'Kodaikanal & Cumbum Escape',
-    destination: 'Alleppey, Kerala',
+    destination: 'Kodaikanal, Tamil Nadu',
     destinationSlug: 'kerala',
     duration: '3 Days / 1 Nights',
     durationDays: 4,
     price: 3200,
     category: 'Student',
-    image: 'https://images.pexels.com/photos/17928231/pexels-photo-17928231.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    image: '/images/p kodaikanal/kodai and cum main.jpeg',
     description: 'Discover crystal-clear lakes, rolling valleys, vibrant plantations, and refreshing mountain escapes.',
     longDescription:
-      'Experience the magic of Kerala\'s backwaters on a traditional houseboat. Glide through palm-fringed canals, watch village life unfold along the banks, and enjoy freshly prepared Keralan cuisine. This honeymoon-special package includes a sunset cruise, Ayurvedic spa treatment, and a Kathakali performance.',
+      'Take a break from your daily routine and enjoy the beauty of Kodaikanal and Cumbum. With cool weather, green hills, beautiful views, and peaceful surroundings, this trip is all about relaxing, exploring new places, and enjoying some time in nature.',
     highlights: ['Accommodation', 'Transportation', 'Meals', 'Sightseeing', 'Activities', 'Support'],
     itinerary: [
       {
@@ -447,10 +447,10 @@ export const packages: Package[] = [
     durationDays: 7,
     price: 8900,
     category: 'Student',
-    image: 'https://images.pexels.com/photos/29494184/pexels-photo-29494184.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    image: '/images/p goa and chickamanglur/goa and chicka main.jpeg',
     description: 'Hills, heritage, nature, and unforgettable memories in one amazing journey.',
     longDescription:
-      'For the adventure seeker, this 7-day expedition covers the best of Himachal Pradesh — from the pine valleys of Manali to the high-altitude Rohtang Pass. Includes river rafting on the Beas, trekking to Jogini Falls, and a drive through dramatic mountain landscapes.',
+      'Enjoy the best of two beautiful destinations, from Goas sunny beaches and lively atmosphere to Chikmagalurs green hills and peaceful surroundings. Explore new places, enjoy beautiful views, and make memories along the way. Its a perfect getaway for those who love both beaches and nature.',
     highlights: ['Accommodation', 'Transportation', 'Meals', 'Activities', 'Tour Guide', 'Support'],
     itinerary: [
       {
@@ -506,12 +506,12 @@ export const packages: Package[] = [
       'Travel insurance',
     ],
     gallery: [
-      'https://images.pexels.com/photos/29494184/pexels-photo-29494184.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      'https://images.pexels.com/photos/944157/pexels-photo-944157.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      'https://images.pexels.com/photos/32261662/pexels-photo-32261662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      'https://images.pexels.com/photos/37835744/pexels-photo-37835744.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      'https://images.pexels.com/photos/8514722/pexels-photo-8514722.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      'https://images.pexels.com/photos/9150857/pexels-photo-9150857.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+      '/images/p goa and chickamanglur/goa and chicka 1.jpeg',
+      '/images/p goa and chickamanglur/goa and chicka 2.jpeg',
+      '/images/p goa and chickamanglur/goa and chicka 3.jpeg',
+      '/images/p goa and chickamanglur/goa and chicka 4.jpeg',
+      '/images/p goa and chickamanglur/goa and chicka 5.jpeg',
+      '/images/p goa and chickamanglur/goa and chicka 6.jpeg',
     ],
     importantInfo: {
       travelRequirements: 'Valid government-issued photo ID required. Rohtang Pass permit needed (arranged on request).',
@@ -523,7 +523,7 @@ export const packages: Package[] = [
   },
   {
     id: '9',
-    slug: 'coorg-coffee-trail-2-days',
+    slug: 'kochi-1-day',
     title: 'Kochi',
     destination: 'Kochi, Kearala',
     destinationSlug: 'coorg',
@@ -531,10 +531,10 @@ export const packages: Package[] = [
     durationDays: 1,
     price: 2100,
     category: 'Weekend',
-    image: 'https://images.pexels.com/photos/33046721/pexels-photo-33046721.png?auto=compress&cs=tinysrgb&h=650&w=940',
+    image: '/images/p kochi/kochi main.jpeg',
     description: 'A beautiful mix of heritage, beaches, culture, shopping, and city life.',
     longDescription:
-      'Coorg (Kodagu) is Karnataka\'s coffee country — a land of rolling green hills, spice plantations, and waterfalls. This weekend getaway includes a coffee plantation tour, a visit to Abbey Falls, and the famous Namdroling Monastery.',
+      'Kochi is a lovely coastal city in Kerala, with plenty to explore. From the famous Chinese fishing nets and Fort Kochi to beautiful beaches and local markets, the city has something for everyone. Its a great place to enjoy Keralas culture, history, and coastal beauty.',
     highlights: ['Transportation', 'Meals', 'Sightseeing', 'Tour Guide'],
     itinerary: [
       {
@@ -586,7 +586,7 @@ export const packages: Package[] = [
     durationDays: 4,
     price: 5200,
     category: 'Student',
-    image: 'https://images.pexels.com/photos/9411154/pexels-photo-9411154.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    image: '/images/p chikamangaluru/chikamang and blr main.jpeg',
     description: 'Misty mountains, endless coffee estates, stunning views, rich heritage, and unforgettable moments.',
     longDescription:
       'Discover Karnataka’s beauty in one incredible journey! Explore the misty hills and coffee plantations of Chikmagalur, the historic wonders of Belur, and the scenic charm of Coorg. A perfect blend of nature, heritage, adventure, and relaxation.',
@@ -724,7 +724,7 @@ export const packages: Package[] = [
     image: 'https://images.pexels.com/photos/33250481/pexels-photo-33250481.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     description: 'Cool mountain air, charming tea gardens, peaceful lakes, and the timeless beauty of the Nilgiris.',
     longDescription:
-      'A perfect offsite retreat for corporate teams. This package combines team-building activities, outdoor adventures, and conference facilities in the serene setting of Coorg. Includes accommodation, all meals, and curated team activities.',
+      'Ooty is a beautiful hill station known for its cool weather, green hills, tea gardens, and scenic views. Its a perfect place to relax, explore nature, enjoy the fresh air, and take a break from everyday life.',
     highlights: ['Accommodation', 'Transportation', 'Meals', 'Activities', 'Support'],
     itinerary: [
       {
@@ -760,10 +760,10 @@ export const packages: Package[] = [
       'Travel insurance',
     ],
     gallery: [
-      'https://images.pexels.com/photos/33250481/pexels-photo-33250481.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      'https://images.pexels.com/photos/33046721/pexels-photo-33046721.png?auto=compress&cs=tinysrgb&h=650&w=940',
-      'https://images.pexels.com/photos/27023315/pexels-photo-27023315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-      'https://images.pexels.com/photos/1181738/pexels-photo-1181738.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+      '/images/p ooty/ooty1.jpeg',
+      '/images/p ooty/ooty2.jpeg',
+      '/images/p ooty/ooty3.jpeg',
+      '/images/p ooty/ooty4.jpeg',
     ],
     importantInfo: {
       travelRequirements: 'Valid government-issued photo ID required.',

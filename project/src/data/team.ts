@@ -6,7 +6,7 @@ export const teamMembers: TeamMember[] = [
     name: 'Parthipan K',
     role: '(Founder)',
     bio: 'With over 4 years of experience in the travel industry, I started WAYON DESTINATIONS with a simple goal — to make quality travel experiences accessible to everyone. I wanted to create a travel company that understands what people truly need when planning a trip and makes the entire experience easier, more comfortable, and memorable.',
-    image: 'images/p owners/owners-2jpeg.jpeg',
+    image: 'images/p owners/owner 2.jpeg',
   },
   {
     id: '2',
@@ -41,6 +41,13 @@ export const teamMembers: TeamMember[] = [
     name: 'Akshay Karun',
     role: '(Trip Coordinator)',
     bio: 'Responsible for coordinating trips and ensuring everything runs smoothly. Always ready to assist travellers, manage arrangements and provide support throughout the journey, making every trip comfortable, organised and enjoyable.',
-    image: 'images/p reviewers/review 7.jpeg',
+    image: 'images/p owners/owner 4.2.jpeg',
+  },
+  {
+    id: '7',
+    name: 'Sankeerth M S',
+    role: '(Technology Executive)',
+    bio: 'Responsible for managing the company technology needs, including website development and maintenance, digital platforms, technical support, and implementing technology solutions to improve daily business operations.',
+    image: 'images/p owners/owner 7.jpeg',
   },
 ];

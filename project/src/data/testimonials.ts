@@ -17,8 +17,8 @@ export const testimonials: Testimonial[] = [
     location: 'Kollam, Kerala',
     rating: 5,
     review:
-      'The Kashmir package exceeded all expectations. The houseboat stay on Dal Lake was magical, and the Gulmarg gondola ride was unforgettable. Thank you for a wonderful experience!',
-    trip: 'Kashmir Paradise on Earth',
+      'Had a wonderful Kodaikanal trip with Wayon Destinations! Everything was well organised, and we really enjoyed the beautiful views and cool weather. The team was friendly and helpful throughout the journey. Overall, a lovely experience and a trip to remember. Highly recommended!',
+    trip: 'Kodaikanal & Cumbum Escape',
     avatar: 'images/p reviewers/review-4.jpeg',
   },
   {
@@ -37,8 +37,8 @@ export const testimonials: Testimonial[] = [
     location: 'Kollam, Kerala',
     rating: 5,
     review:
-      'The Rajasthan heritage trail was a journey through history. The desert camp at Jaisalmer was the highlight. Our guide was excellent and made every fort come alive with stories.',
-    trip: 'Rajasthan Heritage Trail',
+      'Had a great Kochi trip with Wayon Destinations! Everything was well planned, and we enjoyed exploring the beautiful places around the city. The travel arrangements were smooth, and the overall experience was really enjoyable. Highly recommended!',
+    trip: 'Kochi',
     avatar: 'images/p reviewers/review-3.jpeg',
   },
   {
@@ -57,8 +57,8 @@ export const testimonials: Testimonial[] = [
     location: 'Trivandrum, Kerala',
     rating: 5,
     review:
-      'Booked the Himalayan adventure for our college group. The trekking and river rafting were thrilling. Everything was well-organized and safety was clearly a priority.',
-    trip: 'Goa',
+      'Had a wonderful Wayanad trip with Wayon Destinations! Loved the greenery, beautiful views, and peaceful atmosphere. Everything was well organised, and the trip was smooth and enjoyable. Truly a refreshing getaway with great memories. Highly recommended!',
+    trip: 'Wayanad Wilderness Escape',
     avatar: 'images/p reviewers/review-2.jpeg',
   },
 ];
